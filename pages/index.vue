@@ -16,7 +16,7 @@
         <liam />
         <!-- <sophia /> -->
         <talk-to-us />
-        <career />
+        <!-- <career /> -->
         <footer-view />
     </div>
 </template>
